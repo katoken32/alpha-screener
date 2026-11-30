@@ -1,108 +1,108 @@
 {
-  "date": "2026-11-27",
-  "generated_at_utc": "2026-11-27T04:07:56Z",
+  "date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T03:24:01Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
       "ticker": "ECO",
       "rank": 1,
-      "score": 2.2617
+      "score": 2.2113
     },
     {
       "ticker": "OKTA",
       "rank": 2,
-      "score": 1.8105
+      "score": 1.6922
     },
     {
-      "ticker": "ANF",
+      "ticker": "XERS",
       "rank": 3,
-      "score": 1.6928
+      "score": 1.6605
     },
     {
       "ticker": "ORKA",
       "rank": 4,
-      "score": 1.6404
-    },
-    {
-      "ticker": "REPL",
-      "rank": 5,
-      "score": 1.577
+      "score": 1.6318
     },
     {
       "ticker": "GKOS",
+      "rank": 5,
+      "score": 1.5573
+    },
+    {
+      "ticker": "ANF",
       "rank": 6,
-      "score": 1.4405
+      "score": 1.4092
+    },
+    {
+      "ticker": "ROIV",
+      "rank": 7,
+      "score": 1.3911
+    },
+    {
+      "ticker": "REPL",
+      "rank": 8,
+      "score": 1.3239
     },
     {
       "ticker": "FOSL",
-      "rank": 7,
-      "score": 1.4059
-    },
-    {
-      "ticker": "XERS",
-      "rank": 8,
-      "score": 1.4029
+      "rank": 9,
+      "score": 1.3093
     },
     {
       "ticker": "HZO",
-      "rank": 9,
-      "score": 1.3423
+      "rank": 10,
+      "score": 1.2841
     },
     {
-      "ticker": "AMPL",
-      "rank": 10,
-      "score": 1.3075
+      "ticker": "ELF",
+      "rank": 11,
+      "score": 1.2807
     },
     {
       "ticker": "SN",
-      "rank": 11,
-      "score": 1.2679
-    },
-    {
-      "ticker": "CAKE",
       "rank": 12,
-      "score": 1.1392
-    },
-    {
-      "ticker": "VIA",
-      "rank": 13,
-      "score": 1.1318
+      "score": 1.2649
     },
     {
       "ticker": "DHT",
+      "rank": 13,
+      "score": 1.2304
+    },
+    {
+      "ticker": "AMPL",
       "rank": 14,
-      "score": 1.1217
+      "score": 1.1926
+    },
+    {
+      "ticker": "VIA",
+      "rank": 15,
+      "score": 1.1904
     },
     {
       "ticker": "ETON",
-      "rank": 15,
-      "score": 1.1134
+      "rank": 16,
+      "score": 1.167
     },
     {
       "ticker": "DCTH",
-      "rank": 16,
-      "score": 1.0775
-    },
-    {
-      "ticker": "FIGS",
       "rank": 17,
-      "score": 1.0611
+      "score": 1.1453
     },
     {
-      "ticker": "PRCH",
+      "ticker": "KYMR",
       "rank": 18,
-      "score": 1.0487
+      "score": 1.1073
     },
     {
       "ticker": "APPN",
       "rank": 19,
-      "score": 0.9685
+      "score": 0.9588
     },
     {
-      "ticker": "KYMR",
+      "ticker": "SEZL",
       "rank": 20,
-      "score": 0.9504
+      "score": 0.9427
     }
   ]
 }
