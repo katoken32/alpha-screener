@@ -1,108 +1,108 @@
 {
-  "date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T03:24:01Z",
+  "date": "2026-12-01",
+  "generated_at_utc": "2026-12-01T10:42:03Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
       "ticker": "ECO",
       "rank": 1,
-      "score": 2.2113
-    },
-    {
-      "ticker": "OKTA",
-      "rank": 2,
-      "score": 1.6922
-    },
-    {
-      "ticker": "XERS",
-      "rank": 3,
-      "score": 1.6605
-    },
-    {
-      "ticker": "ORKA",
-      "rank": 4,
-      "score": 1.6318
+      "score": 2.1522
     },
     {
       "ticker": "GKOS",
-      "rank": 5,
-      "score": 1.5573
+      "rank": 2,
+      "score": 1.6495
     },
     {
-      "ticker": "ANF",
+      "ticker": "ORKA",
+      "rank": 3,
+      "score": 1.6421
+    },
+    {
+      "ticker": "SLS",
+      "rank": 4,
+      "score": 1.6143
+    },
+    {
+      "ticker": "ATEX",
+      "rank": 5,
+      "score": 1.5944
+    },
+    {
+      "ticker": "KRSA",
       "rank": 6,
-      "score": 1.4092
+      "score": 1.5011
+    },
+    {
+      "ticker": "XERS",
+      "rank": 7,
+      "score": 1.4041
     },
     {
       "ticker": "ROIV",
-      "rank": 7,
-      "score": 1.3911
-    },
-    {
-      "ticker": "REPL",
       "rank": 8,
-      "score": 1.3239
+      "score": 1.3959
     },
     {
-      "ticker": "FOSL",
+      "ticker": "OKTA",
       "rank": 9,
-      "score": 1.3093
-    },
-    {
-      "ticker": "HZO",
-      "rank": 10,
-      "score": 1.2841
-    },
-    {
-      "ticker": "ELF",
-      "rank": 11,
-      "score": 1.2807
-    },
-    {
-      "ticker": "SN",
-      "rank": 12,
-      "score": 1.2649
-    },
-    {
-      "ticker": "DHT",
-      "rank": 13,
-      "score": 1.2304
-    },
-    {
-      "ticker": "AMPL",
-      "rank": 14,
-      "score": 1.1926
-    },
-    {
-      "ticker": "VIA",
-      "rank": 15,
-      "score": 1.1904
+      "score": 1.3065
     },
     {
       "ticker": "ETON",
+      "rank": 10,
+      "score": 1.2668
+    },
+    {
+      "ticker": "FOSL",
+      "rank": 11,
+      "score": 1.235
+    },
+    {
+      "ticker": "ANF",
+      "rank": 12,
+      "score": 1.1756
+    },
+    {
+      "ticker": "REPL",
+      "rank": 13,
+      "score": 1.1601
+    },
+    {
+      "ticker": "FIGS",
+      "rank": 14,
+      "score": 1.157
+    },
+    {
+      "ticker": "ELF",
+      "rank": 15,
+      "score": 1.1156
+    },
+    {
+      "ticker": "DHT",
       "rank": 16,
-      "score": 1.167
+      "score": 1.0771
+    },
+    {
+      "ticker": "SN",
+      "rank": 17,
+      "score": 1.0468
     },
     {
       "ticker": "DCTH",
-      "rank": 17,
-      "score": 1.1453
+      "rank": 18,
+      "score": 1.0069
     },
     {
       "ticker": "KYMR",
-      "rank": 18,
-      "score": 1.1073
-    },
-    {
-      "ticker": "APPN",
       "rank": 19,
-      "score": 0.9588
+      "score": 0.8871
     },
     {
-      "ticker": "SEZL",
+      "ticker": "LIND",
       "rank": 20,
-      "score": 0.9427
+      "score": 0.8381
     }
   ]
 }
