@@ -1,108 +1,108 @@
 {
-  "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T10:42:03Z",
+  "date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T17:28:09Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
       "ticker": "ECO",
       "rank": 1,
-      "score": 2.1522
-    },
-    {
-      "ticker": "GKOS",
-      "rank": 2,
-      "score": 1.6495
+      "score": 2.0987
     },
     {
       "ticker": "ORKA",
-      "rank": 3,
-      "score": 1.6421
+      "rank": 2,
+      "score": 1.6345
     },
     {
       "ticker": "SLS",
-      "rank": 4,
-      "score": 1.6143
+      "rank": 3,
+      "score": 1.6037
     },
     {
       "ticker": "ATEX",
+      "rank": 4,
+      "score": 1.5875
+    },
+    {
+      "ticker": "ABSI",
       "rank": 5,
-      "score": 1.5944
+      "score": 1.558
     },
     {
       "ticker": "KRSA",
       "rank": 6,
-      "score": 1.5011
+      "score": 1.5104
     },
     {
       "ticker": "XERS",
       "rank": 7,
-      "score": 1.4041
+      "score": 1.4911
     },
     {
       "ticker": "ROIV",
       "rank": 8,
-      "score": 1.3959
+      "score": 1.3874
     },
     {
-      "ticker": "OKTA",
+      "ticker": "FOSL",
       "rank": 9,
-      "score": 1.3065
+      "score": 1.3267
     },
     {
       "ticker": "ETON",
       "rank": 10,
-      "score": 1.2668
-    },
-    {
-      "ticker": "FOSL",
-      "rank": 11,
-      "score": 1.235
-    },
-    {
-      "ticker": "ANF",
-      "rank": 12,
-      "score": 1.1756
-    },
-    {
-      "ticker": "REPL",
-      "rank": 13,
-      "score": 1.1601
-    },
-    {
-      "ticker": "FIGS",
-      "rank": 14,
-      "score": 1.157
+      "score": 1.2926
     },
     {
       "ticker": "ELF",
-      "rank": 15,
-      "score": 1.1156
-    },
-    {
-      "ticker": "DHT",
-      "rank": 16,
-      "score": 1.0771
+      "rank": 11,
+      "score": 1.1731
     },
     {
       "ticker": "SN",
-      "rank": 17,
-      "score": 1.0468
-    },
-    {
-      "ticker": "DCTH",
-      "rank": 18,
-      "score": 1.0069
+      "rank": 12,
+      "score": 1.1
     },
     {
       "ticker": "KYMR",
-      "rank": 19,
-      "score": 0.8871
+      "rank": 13,
+      "score": 1.0861
+    },
+    {
+      "ticker": "ANF",
+      "rank": 14,
+      "score": 1.0592
+    },
+    {
+      "ticker": "AMPL",
+      "rank": 15,
+      "score": 1.0139
+    },
+    {
+      "ticker": "VIA",
+      "rank": 16,
+      "score": 1.0139
+    },
+    {
+      "ticker": "DCTH",
+      "rank": 17,
+      "score": 0.985
     },
     {
       "ticker": "LIND",
+      "rank": 18,
+      "score": 0.8967
+    },
+    {
+      "ticker": "IBTA",
+      "rank": 19,
+      "score": 0.8708
+    },
+    {
+      "ticker": "TGTX",
       "rank": 20,
-      "score": 0.8381
+      "score": 0.8315
     }
   ]
 }
