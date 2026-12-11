@@ -1,108 +1,108 @@
 {
-  "date": "2026-12-10",
-  "generated_at_utc": "2026-12-10T10:24:14Z",
+  "date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T11:35:10Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
       "ticker": "SLS",
       "rank": 1,
-      "score": 1.6013
-    },
-    {
-      "ticker": "LIND",
-      "rank": 2,
-      "score": 1.5474
-    },
-    {
-      "ticker": "ATEX",
-      "rank": 3,
-      "score": 1.5202
+      "score": 1.5995
     },
     {
       "ticker": "ROIV",
-      "rank": 4,
-      "score": 1.4457
+      "rank": 2,
+      "score": 1.5386
+    },
+    {
+      "ticker": "LIND",
+      "rank": 3,
+      "score": 1.4751
     },
     {
       "ticker": "AGL",
-      "rank": 5,
-      "score": 1.433
+      "rank": 4,
+      "score": 1.3995
     },
     {
       "ticker": "NTSK",
-      "rank": 6,
-      "score": 1.2593
-    },
-    {
-      "ticker": "LFST",
-      "rank": 7,
-      "score": 1.2217
-    },
-    {
-      "ticker": "ACHC",
-      "rank": 8,
-      "score": 1.1789
+      "rank": 5,
+      "score": 1.245
     },
     {
       "ticker": "ORKA",
-      "rank": 9,
-      "score": 1.122
+      "rank": 6,
+      "score": 1.2284
     },
     {
       "ticker": "DCTH",
-      "rank": 10,
-      "score": 1.0918
-    },
-    {
-      "ticker": "ABSI",
-      "rank": 11,
-      "score": 1.0704
-    },
-    {
-      "ticker": "KRSA",
-      "rank": 12,
-      "score": 1.0692
+      "rank": 7,
+      "score": 1.1525
     },
     {
       "ticker": "ETON",
-      "rank": 13,
-      "score": 1.0395
+      "rank": 8,
+      "score": 1.1178
     },
     {
-      "ticker": "AMLX",
-      "rank": 14,
-      "score": 0.963
+      "ticker": "ATEX",
+      "rank": 9,
+      "score": 1.1064
     },
     {
-      "ticker": "PAYS",
-      "rank": 15,
-      "score": 0.9345
+      "ticker": "LFST",
+      "rank": 10,
+      "score": 1.0866
+    },
+    {
+      "ticker": "KRSA",
+      "rank": 11,
+      "score": 1.0476
+    },
+    {
+      "ticker": "ABSI",
+      "rank": 12,
+      "score": 0.9266
     },
     {
       "ticker": "MBX",
-      "rank": 16,
-      "score": 0.9188
+      "rank": 13,
+      "score": 0.881
+    },
+    {
+      "ticker": "AMPL",
+      "rank": 14,
+      "score": 0.7946
     },
     {
       "ticker": "SLGL",
-      "rank": 17,
-      "score": 0.8041
-    },
-    {
-      "ticker": "FOSL",
-      "rank": 18,
-      "score": 0.7782
+      "rank": 15,
+      "score": 0.7453
     },
     {
       "ticker": "NET",
+      "rank": 16,
+      "score": 0.7256
+    },
+    {
+      "ticker": "FOSL",
+      "rank": 17,
+      "score": 0.723
+    },
+    {
+      "ticker": "PAYC",
+      "rank": 18,
+      "score": 0.6939
+    },
+    {
+      "ticker": "PAYS",
       "rank": 19,
-      "score": 0.7406
+      "score": 0.6838
     },
     {
       "ticker": "VIA",
       "rank": 20,
-      "score": 0.716
+      "score": 0.6675
     }
   ]
 }
