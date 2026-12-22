@@ -1,108 +1,108 @@
 {
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T01:07:45Z",
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-22T03:18:43Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
       "ticker": "CDNA",
       "rank": 1,
-      "score": 2.128
+      "score": 2.129
     },
     {
       "ticker": "RCEL",
       "rank": 2,
-      "score": 1.785
+      "score": 1.787
     },
     {
       "ticker": "KOD",
       "rank": 3,
-      "score": 1.5727
+      "score": 1.5752
     },
     {
       "ticker": "NTSK",
       "rank": 4,
-      "score": 1.5215
+      "score": 1.4051
     },
     {
       "ticker": "AGL",
       "rank": 5,
-      "score": 1.2578
+      "score": 1.2764
     },
     {
       "ticker": "ERAS",
       "rank": 6,
-      "score": 1.1814
-    },
-    {
-      "ticker": "ETON",
-      "rank": 7,
-      "score": 1.1789
-    },
-    {
-      "ticker": "ATEX",
-      "rank": 8,
-      "score": 1.1749
-    },
-    {
-      "ticker": "SYRE",
-      "rank": 9,
-      "score": 1.0982
-    },
-    {
-      "ticker": "ROIV",
-      "rank": 10,
-      "score": 1.0857
+      "score": 1.2551
     },
     {
       "ticker": "KRSA",
-      "rank": 11,
-      "score": 1.0757
+      "rank": 7,
+      "score": 1.2328
+    },
+    {
+      "ticker": "ETON",
+      "rank": 8,
+      "score": 1.1757
+    },
+    {
+      "ticker": "ROIV",
+      "rank": 9,
+      "score": 1.1348
     },
     {
       "ticker": "ORKA",
-      "rank": 12,
-      "score": 1.0192
+      "rank": 10,
+      "score": 1.0861
     },
     {
-      "ticker": "AMPL",
-      "rank": 13,
-      "score": 0.9625
+      "ticker": "ATEX",
+      "rank": 11,
+      "score": 1.0626
+    },
+    {
+      "ticker": "SYRE",
+      "rank": 12,
+      "score": 1.0517
     },
     {
       "ticker": "SLGL",
-      "rank": 14,
-      "score": 0.9428
+      "rank": 13,
+      "score": 0.9323
     },
     {
-      "ticker": "PUBM",
-      "rank": 15,
-      "score": 0.914
+      "ticker": "AMPL",
+      "rank": 14,
+      "score": 0.9149
     },
     {
       "ticker": "PTGX",
+      "rank": 15,
+      "score": 0.8927
+    },
+    {
+      "ticker": "PUBM",
       "rank": 16,
-      "score": 0.8973
+      "score": 0.8693
     },
     {
       "ticker": "FOSL",
       "rank": 17,
-      "score": 0.8179
-    },
-    {
-      "ticker": "RPD",
-      "rank": 18,
-      "score": 0.8154
+      "score": 0.7972
     },
     {
       "ticker": "AMLX",
-      "rank": 19,
-      "score": 0.7989
+      "rank": 18,
+      "score": 0.7711
     },
     {
       "ticker": "CRCT",
+      "rank": 19,
+      "score": 0.7642
+    },
+    {
+      "ticker": "RPD",
       "rank": 20,
-      "score": 0.7771
+      "score": 0.7626
     }
   ]
 }
