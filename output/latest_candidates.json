@@ -1,108 +1,13 @@
 {
-  "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T03:18:43Z",
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T02:08:11Z",
   "source": "alpha-screener",
-  "count": 20,
+  "count": 1,
   "candidates": [
     {
-      "ticker": "CDNA",
+      "ticker": "AATD",
       "rank": 1,
-      "score": 2.129
-    },
-    {
-      "ticker": "RCEL",
-      "rank": 2,
-      "score": 1.787
-    },
-    {
-      "ticker": "KOD",
-      "rank": 3,
-      "score": 1.5752
-    },
-    {
-      "ticker": "NTSK",
-      "rank": 4,
-      "score": 1.4051
-    },
-    {
-      "ticker": "AGL",
-      "rank": 5,
-      "score": 1.2764
-    },
-    {
-      "ticker": "ERAS",
-      "rank": 6,
-      "score": 1.2551
-    },
-    {
-      "ticker": "KRSA",
-      "rank": 7,
-      "score": 1.2328
-    },
-    {
-      "ticker": "ETON",
-      "rank": 8,
-      "score": 1.1757
-    },
-    {
-      "ticker": "ROIV",
-      "rank": 9,
-      "score": 1.1348
-    },
-    {
-      "ticker": "ORKA",
-      "rank": 10,
-      "score": 1.0861
-    },
-    {
-      "ticker": "ATEX",
-      "rank": 11,
-      "score": 1.0626
-    },
-    {
-      "ticker": "SYRE",
-      "rank": 12,
-      "score": 1.0517
-    },
-    {
-      "ticker": "SLGL",
-      "rank": 13,
-      "score": 0.9323
-    },
-    {
-      "ticker": "AMPL",
-      "rank": 14,
-      "score": 0.9149
-    },
-    {
-      "ticker": "PTGX",
-      "rank": 15,
-      "score": 0.8927
-    },
-    {
-      "ticker": "PUBM",
-      "rank": 16,
-      "score": 0.8693
-    },
-    {
-      "ticker": "FOSL",
-      "rank": 17,
-      "score": 0.7972
-    },
-    {
-      "ticker": "AMLX",
-      "rank": 18,
-      "score": 0.7711
-    },
-    {
-      "ticker": "CRCT",
-      "rank": 19,
-      "score": 0.7642
-    },
-    {
-      "ticker": "RPD",
-      "rank": 20,
-      "score": 0.7626
+      "score": 0.0
     }
   ]
 }
