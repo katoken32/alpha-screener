@@ -1,13 +1,7 @@
 {
-  "date": "2026-12-23",
-  "generated_at_utc": "2026-12-23T02:08:11Z",
+  "date": "2026-12-24",
+  "generated_at_utc": "2026-12-24T02:24:21Z",
   "source": "alpha-screener",
-  "count": 1,
-  "candidates": [
-    {
-      "ticker": "AATD",
-      "rank": 1,
-      "score": 0.0
-    }
-  ]
+  "count": 0,
+  "candidates": []
 }
