@@ -1,108 +1,108 @@
 {
-  "date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T04:15:57Z",
+  "date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T02:39:30Z",
   "source": "alpha-screener",
   "count": 20,
   "candidates": [
     {
-      "ticker": "CDNA",
-      "rank": 1,
-      "score": 2.0708
-    },
-    {
       "ticker": "RCEL",
-      "rank": 2,
-      "score": 1.8287
-    },
-    {
-      "ticker": "KRSA",
-      "rank": 3,
-      "score": 1.5923
-    },
-    {
-      "ticker": "KOD",
-      "rank": 4,
-      "score": 1.5794
+      "rank": 1,
+      "score": 1.8248
     },
     {
       "ticker": "ERAS",
-      "rank": 5,
-      "score": 1.5774
+      "rank": 2,
+      "score": 1.5929
+    },
+    {
+      "ticker": "KOD",
+      "rank": 3,
+      "score": 1.5922
+    },
+    {
+      "ticker": "KRSA",
+      "rank": 4,
+      "score": 1.5838
     },
     {
       "ticker": "NTSK",
-      "rank": 6,
-      "score": 1.4978
+      "rank": 5,
+      "score": 1.4589
     },
     {
       "ticker": "ETON",
-      "rank": 7,
-      "score": 1.3115
-    },
-    {
-      "ticker": "SYRE",
-      "rank": 8,
-      "score": 1.1628
+      "rank": 6,
+      "score": 1.3676
     },
     {
       "ticker": "ROIV",
-      "rank": 9,
-      "score": 1.1622
-    },
-    {
-      "ticker": "SLGL",
-      "rank": 10,
-      "score": 1.0721
+      "rank": 7,
+      "score": 1.0358
     },
     {
       "ticker": "ORKA",
-      "rank": 11,
-      "score": 1.0357
+      "rank": 8,
+      "score": 1.0256
+    },
+    {
+      "ticker": "SGHT",
+      "rank": 9,
+      "score": 0.9951
     },
     {
       "ticker": "PTGX",
-      "rank": 12,
-      "score": 1.0121
+      "rank": 10,
+      "score": 0.9793
     },
     {
       "ticker": "CMBT",
-      "rank": 13,
-      "score": 0.9961
-    },
-    {
-      "ticker": "ATEX",
-      "rank": 14,
-      "score": 0.9227
-    },
-    {
-      "ticker": "CRCT",
-      "rank": 15,
-      "score": 0.9142
-    },
-    {
-      "ticker": "AMPL",
-      "rank": 16,
-      "score": 0.8187
-    },
-    {
-      "ticker": "EGG",
-      "rank": 17,
-      "score": 0.7762
+      "rank": 11,
+      "score": 0.9156
     },
     {
       "ticker": "RPD",
-      "rank": 18,
-      "score": 0.7304
+      "rank": 12,
+      "score": 0.7527
+    },
+    {
+      "ticker": "TLS",
+      "rank": 13,
+      "score": 0.7291
+    },
+    {
+      "ticker": "EGG",
+      "rank": 14,
+      "score": 0.7242
+    },
+    {
+      "ticker": "S",
+      "rank": 15,
+      "score": 0.7089
     },
     {
       "ticker": "CODI",
-      "rank": 19,
-      "score": 0.7207
+      "rank": 16,
+      "score": 0.7075
+    },
+    {
+      "ticker": "PAYC",
+      "rank": 17,
+      "score": 0.6819
     },
     {
       "ticker": "SN",
+      "rank": 18,
+      "score": 0.6171
+    },
+    {
+      "ticker": "TGTX",
+      "rank": 19,
+      "score": 0.5921
+    },
+    {
+      "ticker": "VIA",
       "rank": 20,
-      "score": 0.6906
+      "score": 0.5831
     }
   ]
 }
